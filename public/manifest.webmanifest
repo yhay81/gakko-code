@@ -1,0 +1,10 @@
+{
+  "name": "学校コード引き",
+  "short_name": "学校コード引き",
+  "description": "文部科学省の学校コードを学校名、所在地、学校種から探してまとめる",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f1e3",
+  "theme_color": "#173c34",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

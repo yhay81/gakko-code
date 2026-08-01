@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">学校コード引き</title>
+  <desc id="desc">都道府県と学校種の台帳から学校を選び、文部科学省の学校コード札をそろえる</desc>
+  <rect width="1200" height="630" fill="#f7f1e3"/>
+  <path d="M0 563h1200v67H0z" fill="#e5b83f"/>
+  <rect x="42" y="38" width="1116" height="525" rx="15" fill="#173c34" stroke="#795d3c" stroke-width="12"/>
+  <rect x="62" y="58" width="1076" height="485" rx="7" fill="none" stroke="#eff5e9" stroke-opacity=".22" stroke-width="2"/>
+  <g transform="translate(102 104)" font-family="sans-serif">
+    <text x="0" y="20" fill="#e5b83f" font-size="15" font-weight="700" letter-spacing="5">MEXT SCHOOL DIRECTORY</text>
+    <text x="0" y="78" fill="#fffdf8" font-size="43" font-weight="800" letter-spacing="5">学校コード引き</text>
+    <text x="1" y="120" fill="#dce8f0" font-size="20" letter-spacing="2">学校を選ぶ。コード札がそろう。</text>
+  </g>
+  <g transform="translate(95 286)" font-family="sans-serif">
+    <rect width="430" height="150" rx="8" fill="#fffdf8" stroke="#102a24" stroke-width="5"/>
+    <path d="M0 0h430v38H0z" fill="#eadfca"/>
+    <rect x="18" y="12" width="78" height="15" fill="#dce8f0"/>
+    <rect x="106" y="12" width="53" height="15" fill="#f8edc5"/>
+    <rect x="169" y="12" width="44" height="15" fill="#d9eee4"/>
+    <text x="22" y="73" fill="#173c34" font-family="monospace" font-size="27" font-weight="800" letter-spacing="2">B113210000012</text>
+    <text x="22" y="106" fill="#16251f" font-size="18" font-weight="700">学校名と所在地から確認</text>
+    <text x="22" y="132" fill="#637068" font-size="13">学校コード ・ 学校種 ・ 設置区分</text>
+    <rect x="337" y="54" width="70" height="55" rx="4" fill="#315f85"/>
+    <text x="372" y="88" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">コピー</text>
+  </g>
+  <g transform="translate(610 118)" stroke="#102a24" stroke-width="6" font-family="sans-serif">
+    <g transform="translate(0 112)">
+      <path d="M0 45 92 0l92 45" fill="#b84c3e"/>
+      <rect x="15" y="43" width="154" height="138" fill="#e5b83f"/>
+      <rect x="40" y="74" width="29" height="31" fill="#315f85" stroke-width="3"/>
+      <rect x="113" y="74" width="29" height="31" fill="#315f85" stroke-width="3"/>
+      <rect x="77" y="126" width="31" height="55" fill="#fffdf8" stroke-width="3"/>
+      <text x="92" y="69" text-anchor="middle" fill="#173c34" stroke="none" font-size="22" font-weight="800">小</text>
+      <rect x="118" y="148" width="51" height="24" fill="#b84c3e" stroke-width="2"/>
+      <text x="143" y="165" text-anchor="middle" fill="#fff" stroke="none" font-family="monospace" font-size="13">B1</text>
+    </g>
+    <g transform="translate(198 55)">
+      <path d="M0 45 98 0l98 45" fill="#b84c3e"/>
+      <rect x="14" y="43" width="168" height="195" fill="#dce8f0"/>
+      <circle cx="98" cy="80" r="17" fill="#fffdf8" stroke-width="4"/>
+      <path d="M98 80V68m0 12 10 6" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <rect x="32" y="116" width="27" height="32" fill="#315f85" stroke-width="3"/>
+      <rect x="83" y="116" width="27" height="32" fill="#315f85" stroke-width="3"/>
+      <rect x="134" y="116" width="27" height="32" fill="#315f85" stroke-width="3"/>
+      <rect x="79" y="184" width="38" height="54" fill="#fffdf8" stroke-width="3"/>
+      <text x="98" y="178" text-anchor="middle" fill="#173c34" stroke="none" font-size="23" font-weight="800">高</text>
+      <rect x="130" y="200" width="51" height="27" fill="#b84c3e" stroke-width="2"/>
+      <text x="155" y="219" text-anchor="middle" fill="#fff" stroke="none" font-family="monospace" font-size="13">D1</text>
+    </g>
+    <g transform="translate(408 0)">
+      <path d="M0 49 101 0l101 49" fill="#315f85"/>
+      <rect x="14" y="47" width="174" height="246" fill="#eadfca"/>
+      <path d="M39 102h124v18H39zm0 113h124v18H39zM48 120h17v95H48zm45 0h17v95H93zm45 0h17v95h-17z" fill="#315f85" stroke="none"/>
+      <text x="101" y="91" text-anchor="middle" fill="#173c34" stroke="none" font-size="24" font-weight="800">大</text>
+      <rect x="136" y="254" width="51" height="28" fill="#b84c3e" stroke-width="2"/>
+      <text x="161" y="274" text-anchor="middle" fill="#fff" stroke="none" font-family="monospace" font-size="13">F1</text>
+    </g>
+  </g>
+  <g transform="translate(93 472)" font-family="sans-serif">
+    <rect width="146" height="38" rx="3" fill="#f8edc5"/>
+    <rect x="158" width="124" height="38" rx="3" fill="#dce8f0"/>
+    <rect x="294" width="142" height="38" rx="3" fill="#f2d7d0"/>
+    <text x="73" y="25" text-anchor="middle" fill="#173c34" font-size="13" font-weight="700">都道府県</text>
+    <text x="220" y="25" text-anchor="middle" fill="#173c34" font-size="13" font-weight="700">学校種</text>
+    <text x="365" y="25" text-anchor="middle" fill="#6f2b23" font-size="13" font-weight="700">現役 / 廃止</text>
+  </g>
+  <text x="1094" y="524" text-anchor="end" fill="#dce8f0" font-family="sans-serif" font-size="14" letter-spacing="2">文部科学省 60,285校</text>
+</svg>
