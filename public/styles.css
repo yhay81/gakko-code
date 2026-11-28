@@ -16,12 +16,7 @@
   --line: #c9bea8;
   --white: #fffdf8;
   font-family:
-    "Yu Gothic UI",
-    "Hiragino Sans",
-    Meiryo,
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
+    "Yu Gothic UI", "Hiragino Sans", Meiryo, system-ui, -apple-system, BlinkMacSystemFont,
     sans-serif;
   font-synthesis: none;
   line-height: 1.65;
